@@ -1,0 +1,24 @@
+.progress-bar{
+    height: 10px;
+    width: 100%;
+    background-color: var(--bg-color);
+    border-radius: 50px;
+}
+
+.progress{
+    height: 10px;
+    width: 10%;
+    background-color: var(--primary-color);
+    border-radius: 50px;
+}
+
+.quiz-wrapper{
+    height: 350px
+}
+
+.ans-btn-div{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 2fr;
+    gap: 20px;
+}

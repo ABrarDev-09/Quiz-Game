@@ -1,0 +1,66 @@
+/* special Components */
+.pop-shadow {
+    box-shadow: -2px 10px 0 -2px var(--pop-shadow),
+        2px 10px 0 -2px var(--pop-shadow);
+}
+
+.pop {
+    box-shadow: -1px 8px 0 -1px var(--pop-shadow),
+        1px 8px 0 -1px var(--pop-shadow);
+}
+
+.pop:hover {
+    transform: translateY(2px);
+    box-shadow: -1px 6px 0 -1px var(--pop-shadow),
+        1px 6px 0 -1px var(--pop-shadow);
+}
+
+.pop:active {
+    transform: translateY(6px);
+    box-shadow: -1px 0 0 -1px var(--pop-shadow),
+        1px 0 0 -1px var(--pop-shadow);
+}
+
+.btn {
+    height: 60px;
+    border: none;
+    border-radius: 15px;
+    padding-inline: 20px;
+    font-weight: 600;
+    font-family: var(--font-base);
+    /* font-size: var(--fs-md); */
+    transition: var(--animation-speed);;
+}
+
+.btn-primary {
+    --pop-shadow: var(--primary-shadow-color);
+    background-color: var(--primary-color);
+    color: var(--text-light-color);
+}
+
+.btn-secondary {
+    --pop-shadow: var(--secondary-shadow-color);
+    background-color: var(--secondary-color);
+    color: var(--text-dark-color);
+}
+
+.opt {
+    --pop-shadow: var(--secondary-shadow-color);
+    height: 60px;
+    background-color: var(--secondary-color);
+    color: var(--text-dark-color);
+    border: none;
+    border-radius: 15px;
+    padding: 0 1rem 0 1rem;
+    font-weight: 600;
+    font-size: var(--fs-sm);
+    font-family: var(--font-base);
+    margin-bottom: var(--space-3);
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url('SVG/caret-down.svg');
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    transition: var(--animation-speed);
+}

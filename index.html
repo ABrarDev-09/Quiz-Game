@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="CSS/reset.css">
+    <link rel="stylesheet" href="CSS/variables.css">
+    <link rel="stylesheet" href="CSS/utilities.css">
+    <link rel="stylesheet" href="CSS/layout.css">
+    <link rel="stylesheet" href="CSS/component.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div class="surface flex text-center column height-full pop-shadow hidden" id="startScreen">
+            <h1 class="fs-xl">Quiz Game</h1>
+            <p class="fs-md fw-bold space-5">Test your knowledge and challenge yourself</p>
+            <select class="opt pop" id="quiz-select">
+                <option value="" disabled selected hidden>Number of Questions</option>
+                <option>5 Questions</option>
+                <option>10 Questions</option>
+                <option>15 Questions</option>
+                <option>20 Questions</option>
+            </select>
+            <select class="opt pop" name="quiz-type" id="quizType-select">
+                <option value="" disabled selected hidden>Questions Category</option>
+                <option>Geography</option>
+                <option>Technology</option>
+                <option>General Knowledge</option>
+                <option>History & Heritage</option>
+                <option>Food & Drink</option>
+            </select>
+            <button class="btn btn-primary pop" id="startCta" onclick="startQuiz()">Start Quiz</button>
+        </div>
+        <!-- Quiz Screen -->
+        <div class="surface flex text-center column height-full pop-shadow" id="quizScreen">
+            <div class="progress-bar space-3">
+                <div class="progress" id="progress"></div>
+            </div>
+            <p class="fs-lg fw-bold space-3" id="quizCounter">0/0</p>
+            <div class="quiz-wrapper">
+                <h1 class="quiz" id="quiz">Where does "Fire in the hole" came from?</h1>
+            </div>
+            <div class="ans-btn-div">
+                <button class="btn btn-secondary fs-sm pop" id="ansBtn">WHO KNOWS??</button>
+                <button class="btn btn-secondary fs-sm pop" id="ansBtn">WHO KNOWS??</button>
+                <button class="btn btn-secondary fs-sm pop" id="ansBtn">WHO KNOWS??</button>
+                <button class="btn btn-secondary fs-sm pop" id="ansBtn">WHO KNOWS??</button>
+                <button class="btn btn-primary fs-md pop grid-full-row" id="checkCta">Check</button>
+            </div>
+        </div>
+        <!-- End Screen -->
+        <div class="hidden" id="resultScreen">
+            <h1>Quiz Completed!</h1>
+            <div class="results">
+                <p>You scored</p>
+                <h1><span class="main-score"></span>0/0</h1>
+                <div class="bar">
+                    <div class="filled-bar"></div>
+                </div>
+            </div>
+            <p class="win-msg" id="winMsg"></p>
+            <div class="pill">
+                <div class="correct-pill">
+                    <p id="correct-result"></p>
+                </div>
+                <div class="wrong-pill">
+                    <p id="wrong-result"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
