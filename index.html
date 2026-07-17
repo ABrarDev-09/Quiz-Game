@@ -16,9 +16,9 @@
 <body>
     <div class="container">
         <!-- Start Screen -->
-        <div class="surface flex text-center column height-full pop-shadow hidden" id="startScreen">
+        <div class="surface flex text-center column height-full pop-shadow" id="startScreen">
             <h1 class="fs-xl">Quiz Game</h1>
-            <p class="fs-md fw-bold space-5">Test your knowledge and challenge yourself</p>
+            <p class="fs-md fw-bold txt-mute space-5">Test your knowledge and challenge yourself</p>
             <select class="opt pop" id="quiz-select">
                 <option value="" disabled selected hidden>Number of Questions</option>
                 <option>5 Questions</option>
@@ -34,44 +34,45 @@
                 <option>History & Heritage</option>
                 <option>Food & Drink</option>
             </select>
-            <button class="btn btn-primary pop" id="startCta" onclick="startQuiz()">Start Quiz</button>
+            <button class="btn btn-primary fs-md pop" id="startCta" onclick="startQuiz()">Start Quiz</button>
         </div>
         <!-- Quiz Screen -->
-        <div class="surface flex text-center column height-full pop-shadow" id="quizScreen">
+        <div class="surface flex text-center column height-full pop-shadow hidden" id="quizScreen">
             <div class="progress-bar space-3">
                 <div class="progress" id="progress"></div>
             </div>
             <p class="fs-lg fw-bold space-3" id="quizCounter">0/0</p>
             <div class="quiz-wrapper">
-                <h1 class="quiz" id="quiz">Where does "Fire in the hole" came from?</h1>
+                <h1 class="quiz" id="quiz">What is the largest ocean on Earth?</h1>
             </div>
             <div class="ans-btn-div">
-                <button class="btn btn-secondary fs-sm pop" id="ansBtn">WHO KNOWS??</button>
-                <button class="btn btn-secondary fs-sm pop" id="ansBtn">WHO KNOWS??</button>
-                <button class="btn btn-secondary fs-sm pop" id="ansBtn">WHO KNOWS??</button>
-                <button class="btn btn-secondary fs-sm pop" id="ansBtn">WHO KNOWS??</button>
+                <button class="btn btn-secondary fs-sm pop" id="ansBtn">Atlantic</button>
+                <button class="btn btn-secondary fs-sm pop" id="ansBtn">Indian</button>
+                <button class="btn btn-secondary fs-sm pop" id="ansBtn">Pacific</button>
+                <button class="btn btn-secondary fs-sm pop" id="ansBtn">Arctic</button>
                 <button class="btn btn-primary fs-md pop grid-full-row" id="checkCta">Check</button>
             </div>
         </div>
         <!-- End Screen -->
-        <div class="hidden" id="resultScreen">
-            <h1>Quiz Completed!</h1>
+        <div class="surface flex text-center column height-full pop-shadow hidden" id="resultScreen">
+            <h1 class="fs-xl space-2">Quiz Completed!</h1>
             <div class="results">
-                <p>You scored</p>
-                <h1><span class="main-score"></span>0/0</h1>
-                <div class="bar">
-                    <div class="filled-bar"></div>
+                <p class="fs-lg fw-base txt-mute">You scored</p>
+                <p class="fs-lg fw-bold"><span class="lg-num">0</span>/0</p>
+                <div class="stat-progress-bar space-4">
+                    <div class="stat-progress"></div>
                 </div>
             </div>
-            <p class="win-msg" id="winMsg"></p>
-            <div class="pill">
-                <div class="correct-pill">
-                    <p id="correct-result"></p>
+            <p class="fs-lg fw-bold space-4" id="winMsg">Excellent!</p>
+            <div class="flex justify-center width-full gap space-4">
+                <div class="pill correct-clr">
+                    <p id="correct-result">Correct: <span>0</span></p>
                 </div>
-                <div class="wrong-pill">
-                    <p id="wrong-result"></p>
+                <div class="pill wrong-clr">
+                    <p id="wrong-result">Wrong: <span>0</span></p>
                 </div>
             </div>
+            <button class="btn btn-primary fs-md pop">Try again</button>
         </div>
     </div>
 

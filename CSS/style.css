@@ -7,13 +7,13 @@
 
 .progress{
     height: 10px;
-    width: 10%;
+    width: 0;
     background-color: var(--primary-color);
     border-radius: 50px;
 }
 
 .quiz-wrapper{
-    height: 350px
+    height: 300px
 }
 
 .ans-btn-div{
@@ -21,4 +21,22 @@
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 2fr;
     gap: 20px;
+}
+
+.lg-num{
+    font-size: 60px;
+}
+
+.stat-progress-bar{
+    background-color: var(--bg-color);
+    height: 15px;
+    width: 100%;
+    border-radius: 50px;
+}
+
+.stat-progress{
+    background-color: var(--primary-color);
+    height: 15px;
+    width: 0;
+    border-radius: 50px;
 }

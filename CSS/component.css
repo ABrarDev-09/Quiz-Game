@@ -1,7 +1,7 @@
 /* special Components */
 .pop-shadow {
-    box-shadow: -2px 10px 0 -2px var(--pop-shadow),
-        2px 10px 0 -2px var(--pop-shadow);
+    box-shadow: -1px 10px 0 -1px var(--pop-shadow),
+        1px 10px 0 -1px var(--pop-shadow);
 }
 
 .pop {
@@ -28,7 +28,6 @@
     padding-inline: 20px;
     font-weight: 600;
     font-family: var(--font-base);
-    /* font-size: var(--fs-md); */
     transition: var(--animation-speed);;
 }
 
@@ -63,4 +62,16 @@
     background-repeat: no-repeat;
     background-position: right 1rem center;
     transition: var(--animation-speed);
+}
+
+.pill{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-md);
+    height: 50px;
+    width: 150px;
+    border-radius: 50px;
+    color: var(--text-dark-color);
 }
