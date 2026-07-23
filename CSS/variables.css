@@ -12,10 +12,10 @@
     --primary-shadow-color: hsl(207, 90%, 45%);
     --secondary-color: hsl(210, 17%, 100%);
     --secondary-shadow-color: hsl(210, 17%, 85%);
-    --correct-color: hsl(145, 90%, 60%);
-    --correct-shadow-color: hsl(145, 90%, 50%);
-    --wrong-color: hsl(350, 90%, 60%);
-    --wrong-shadow-color: hsl(350, 90%, 50%);
+    --success-color: hsl(145, 90%, 60%);
+    --success-shadow-color: hsl(145, 90%, 50%);
+    --danger-color: hsl(350, 47%, 80%);
+    --danger-shadow-color: hsl(350, 85%, 70%);
 
     /* Spacing */
     --space-1: 0.5rem;

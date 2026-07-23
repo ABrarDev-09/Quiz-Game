@@ -28,7 +28,8 @@
     padding-inline: 20px;
     font-weight: 600;
     font-family: var(--font-base);
-    transition: var(--animation-speed);;
+    transition: var(--animation-speed);
+    ;
 }
 
 .btn-primary {
@@ -46,6 +47,7 @@
 .opt {
     --pop-shadow: var(--secondary-shadow-color);
     height: 60px;
+    width: 100%;
     background-color: var(--secondary-color);
     color: var(--text-dark-color);
     border: none;
@@ -64,7 +66,7 @@
     transition: var(--animation-speed);
 }
 
-.pill{
+.pill {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -75,3 +77,4 @@
     border-radius: 50px;
     color: var(--text-dark-color);
 }
+

@@ -47,6 +47,7 @@
 
 .hidden {
     display: none;
+    opacity: 0;
 }
 
 .height-full {
@@ -106,10 +107,10 @@
 }
 
 .correct-clr{
-    background-color: var(--correct-color);
-    --pop-shadow: var(--correct-shadow-color);
+    background-color: var(--success-color);
+    --pop-shadow: var(--success-shadow-color);
 }
 .wrong-clr{
-    background-color: var(--wrong-color);
-    --pop-shadow: var(--wrong-shadow-color);
+    background-color: var(--danger-color);
+    --pop-shadow: var(--danger-shadow-color);
 }

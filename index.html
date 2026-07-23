@@ -14,19 +14,25 @@
 </head>
 
 <body>
+    <div class="toast hidden" id="toast">
+        <p class="error-msg" id="error-msg"></p>
+    </div>
     <div class="container">
         <!-- Start Screen -->
         <div class="surface flex text-center column height-full pop-shadow" id="startScreen">
             <h1 class="fs-xl">Quiz Game</h1>
             <p class="fs-md fw-bold txt-mute space-5">Test your knowledge and challenge yourself</p>
-            <select class="opt pop" id="quiz-select">
-                <option value="" disabled selected hidden>Number of Questions</option>
-                <option>5 Questions</option>
-                <option>10 Questions</option>
-                <option>15 Questions</option>
-                <option>20 Questions</option>
-            </select>
-            <select class="opt pop" name="quiz-type" id="quizType-select">
+            <div class="select-wrapper">
+                <select class="opt pop" id="selectQuantity" autocomplete="off">
+                    <option value="" disabled selected hidden>Number of Questions</option>
+                    <option>5 Questions</option>
+                    <option>10 Questions</option>
+                    <option>15 Questions</option>
+                    <option>20 Questions</option>
+                </select>
+            </div>
+            <div class="select-wrapper">
+                <select class="opt pop" id="selectCategory" autocomplete="off">
                 <option value="" disabled selected hidden>Questions Category</option>
                 <option>Geography</option>
                 <option>Technology</option>
@@ -34,6 +40,7 @@
                 <option>History & Heritage</option>
                 <option>Food & Drink</option>
             </select>
+        </div>
             <button class="btn btn-primary fs-md pop" id="startCta" onclick="startQuiz()">Start Quiz</button>
         </div>
         <!-- Quiz Screen -->
@@ -75,7 +82,7 @@
             <button class="btn btn-primary fs-md pop">Try again</button>
         </div>
     </div>
-
+    
     <script src="script.js"></script>
 </body>
 
